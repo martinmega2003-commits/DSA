@@ -1,0 +1,1 @@
+Myluju te karolinko moc
